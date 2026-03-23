@@ -1,0 +1,30 @@
+[
+  {
+    "analysis_id": "seed-001",
+    "created_at": "2026-02-04T14:22:00",
+    "property": "123 Commerce Blvd, Austin TX",
+    "key_signals": {
+      "vacancy_rate": "22%",
+      "cap_rate": "6.8-7.4%",
+      "market_trend": "negative absorption",
+      "anchor_tenant_risk": "medium",
+      "asking_price_assessment": "aggressive but justifiable given recent comparable sales"
+    },
+    "brief": "PROPERTY INTELLIGENCE BRIEF — 123 Commerce Blvd, Austin TX\n\nLEASE RISK: HIGH. TechCorp Solutions (20% of GLA) has a lease expiring December 2026 with no renewal discussions on record. Loss of this tenant would reduce occupancy from 74% to approximately 54%, materially impacting NOI. In-place rents average $24/SF against a market that has softened. Lease escalations of 2% annually are below inflation. No significant lease protections for the landlord are in evidence.\n\nMARKET POSITION: The Austin CBD fringe office submarket showed a vacancy rate of approximately 22% in Q4 2025, with negative net absorption for the third consecutive quarter. Average asking rents for Class B product in this submarket range from $22–28/SF gross. Cap rates for comparable assets have compressed slightly to the 6.8–7.4% range as transaction volume has remained thin. The asking price of $18.5M implies a cap rate of ~6.1%, which is aggressive relative to current market comps.\n\nOPERATIONAL FLAGS: The property presents elevated deferred maintenance risk. HVAC systems are original to the 1987 build-out (37 years old) with no documented capital replacement plan. The west wing roof has not been replaced and is near end of useful life. No third-party property condition report is available. Elevator last serviced in 2021. Parking ratio of 2.8/1,000 SF is below the submarket standard of 3.5/1,000 SF.\n\nOVERALL RECOMMENDATION: Proceed with caution. The asking price is optimistic given current submarket vacancy trends and the near-term anchor tenant rollover risk. Recommend commissioning a property condition assessment before proceeding. Any offer should be conditioned on TechCorp renewal discussions and a cap rate in the 6.8–7.2% range.",
+    "overall_recommendation": "Proceed with caution. Commission property condition assessment. Offer contingent on TechCorp renewal discussions at 6.8–7.2% cap rate."
+  },
+  {
+    "analysis_id": "seed-002",
+    "created_at": "2025-12-25T10:05:00",
+    "property": "800 Congress Ave, Austin TX",
+    "key_signals": {
+      "vacancy_rate": "19%",
+      "cap_rate": "6.2-6.8%",
+      "market_trend": "stable",
+      "anchor_tenant_risk": "low",
+      "asking_price_assessment": "in-line with market comparables"
+    },
+    "brief": "PROPERTY INTELLIGENCE BRIEF — 800 Congress Ave, Austin TX\n\nLEASE RISK: LOW to MEDIUM. The tenant roster is diversified across 12 tenants with staggered lease expirations. The largest tenant occupies 15% of GLA with a lease running through 2029. Average in-place rents of $31/SF are at market. Lease structures include 3% annual escalations and standard landlord-favorable renewal provisions.\n\nMARKET POSITION: The Austin Congress Avenue corridor showed a vacancy rate of approximately 19% in Q3 2025, relatively stable versus the prior two quarters. Class A and B product along this corridor continues to attract tenant demand from professional services and financial firms. Cap rates for comparable assets in this corridor have been in the 6.2–6.8% range on recent transactions. The asking price is assessed as in-line with recent comparables.\n\nOPERATIONAL FLAGS: The property was substantially renovated in 2018 including MEP systems, elevators, and facade. A third-party property condition report from 2023 showed no material deferred maintenance. Parking ratio of 3.2/1,000 SF is adequate for the submarket. Minor items include lobby cosmetics and one HVAC unit on the 4th floor that will require replacement within 18 months.\n\nOVERALL RECOMMENDATION: Favorable acquisition candidate. Pricing is in-line with market. Operational risk is low given recent capital investment. Recommend standard due diligence with focus on lease renewal probability for the 2026–2027 expiration cluster (three tenants totaling 22% of GLA).",
+    "overall_recommendation": "Favorable acquisition. Standard due diligence recommended with focus on 2026-2027 lease renewal cluster."
+  }
+]

@@ -1,0 +1,9 @@
+request_id,suite,description,submitted_at
+1,Suite 101,Bathroom faucet drips intermittently throughout the day. Tenant has reported it multiple times over the past two weeks.,2026-03-20 09:14:00
+2,Suite 205,Overhead light fixture flickering in main conference room. Happens frequently during meetings.,2026-03-20 10:02:00
+3,Suite 312,HVAC unit not cooling properly. Room temperature measured at 79F. Thermostat set to 70F.,2026-03-20 11:30:00
+4,Suite 108,URGENT — Water actively leaking from ceiling directly above the main electrical panel. Water spreading fast across floor. We have shut off the room but need immediate help.,2026-03-20 11:47:00
+5,Common Area,Lobby entrance door handle is loose and wobbles when pulled. Not a security issue yet but deteriorating.,2026-03-21 08:55:00
+6,Suite 415,Network and internet closet door lock is broken — door will not lock. Closet contains server equipment and cabling.,2026-03-21 09:20:00
+7,Suite 203,Large carpet stain near suite entrance. Appears to be coffee. Tenant asking for professional cleaning before client visit next week.,2026-03-21 10:05:00
+8,Suite 301,Elevator producing loud grinding noise on ascent between floors 2 and 4. Multiple tenants have reported this. Has been getting worse over the past 3 days.,2026-03-21 14:30:00
